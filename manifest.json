@@ -3,7 +3,7 @@
   "short_name": "NOUR ACADEMY",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#FFFDF5",
+  "background_color": "#075B3C",
   "theme_color": "#075B3C",
   "description": "De la première lettre à la lecture du Coran.",
   "orientation": "portrait-primary",
